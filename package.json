@@ -10,24 +10,16 @@
         "dev": "webpack serve --mode development",
         "lint": "eslint src/",
         "test": "jest",
-        "test:watch": "jest --watch",
+        "watch": "jest --watch",
         "prepare": "husky"
-    },
-    "jest": {
-        "testEnvironment": "node",
-        "collectCoverageFrom": [
-            "src/**/*.js",
-            "!src/index.js"
-        ],
-        "coveragePathIgnorePatterns": [
-            "/node_modules/"
-        ]
     },
     "keywords": [],
     "author": "",
     "license": "ISC",
     "devDependencies": {
+        "@babel/preset-env": "^7.29.7",
         "@eslint/js": "^10.0.1",
+        "babel-jest": "^30.4.1",
         "css-loader": "^7.1.4",
         "eslint": "^10.1.0",
         "globals": "^15.12.0",
